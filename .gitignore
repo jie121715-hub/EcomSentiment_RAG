@@ -1,0 +1,47 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights (too large for GitHub, download separately)
+# These include: bert-base-chinese, bge-m3, bge-reranker-large,
+# bert_query_classifier, nlp_bert_document-segmentation_chinese-base
+*.bin
+*.safetensors
+*.h5
+*.msgpack
+*.pt
+*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Claude
+.claude/
+.cc-connect/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.sqlite3
+*.db
+
+# Cache
+.pytest_cache/
+*.cache
+
+# Jupyter
+.ipynb_checkpoints/
